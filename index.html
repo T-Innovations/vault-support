@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Support page for VAULT — The Heist Game. Crack code combos, duel rivals online, and contact the developer.">
+<meta name="description" content="Support page for VAULT — The Heist Game (iPhone &amp; Android). Crack code combos, duel rivals online, and contact the developer.">
 <title>VAULT — Support</title>
 <style>
   :root {
@@ -109,8 +109,8 @@
   <section>
     <h2>About</h2>
     <div class="card">
-      <p>VAULT is a code-cracking puzzle game for iPhone. Each level is a numeric vault combination of unique digits 0–9 — you have 10 attempts to crack it. Earn virtual gold (oz), unlock harder vaults, duel rival players online, and climb the global Game Center leaderboard.</p>
-      <p><strong>Developer:</strong> T-Innovations &middot; <strong>Platform:</strong> iOS 17+ &middot; <strong>Price:</strong> Free, no in-app purchases, no ads.</p>
+      <p>VAULT is a code-cracking puzzle game for <strong>iPhone</strong> and <strong>Android</strong>. Each level is a numeric vault combination of unique digits 0–9 — crack it before the alarm trips (you get 10 attempts, scaling up to 15 on the biggest vaults). Earn virtual gold (oz), unlock harder vaults, duel rivals online or team up for a Group Heist, and climb the global leaderboard.</p>
+      <p><strong>Developer:</strong> T-Innovations &middot; <strong>Platforms:</strong> iOS 17+ &middot; Android 7.0+ &middot; <strong>Price:</strong> Free, no in-app purchases, no ads.</p>
     </div>
   </section>
 
@@ -124,17 +124,18 @@
         <li><strong>Gold dot</strong> — right digit, wrong slot.</li>
         <li><strong>Empty dot</strong> — that digit isn&rsquo;t in the combo.</li>
       </ul>
-      <p>Crack a vault in 10 attempts or fewer to earn oz. First crack of a level pays full price; each replay pays one less, dropping to zero once mastered.</p>
+      <p>Crack a vault within your attempts to earn oz — you get 10 attempts on the smaller vaults, scaling up to 15 on the 10-digit KINGPIN. First crack of a level pays full price; each replay pays one less, dropping to zero once mastered.</p>
 
       <h3>Duel mode</h3>
-      <p>Tap the <strong>Duel mode</strong> card on the home screen to face a rival. Four sub-modes:</p>
+      <p>Tap the <strong>Duel mode</strong> card on the home screen to face a rival. Five sub-modes:</p>
       <ul>
         <li><strong>vs. Computer</strong> — practice against a bot in real time. No oz on the line.</li>
         <li><strong>Pass &amp; play</strong> — two players, one device, take turns.</li>
         <li><strong>Round-by-round online</strong> — alternating turns with a real opponent, unlimited guesses. Most precise wins.</li>
         <li><strong>Sprint online</strong> — both players guess simultaneously, 10 guesses each. Fastest crack wins.</li>
+        <li><strong>Group Heist online</strong> — 2–4 players race to crack one shared code, taking turns in a random order. Every guess and its feedback is shown to all players; the first to crack it wins.</li>
       </ul>
-      <p>Online modes pay <strong>+5 oz</strong> to the winner and deduct <strong>&minus;2 oz</strong> from the loser (balance never drops below zero).</p>
+      <p>Online modes pay <strong>+5 oz</strong> to the winner and deduct <strong>&minus;2 oz</strong> from each other player (balance never drops below zero).</p>
 
       <h3>Memory-aid tags</h3>
       <p>Press and hold any digit on the keypad to tag it green (&ldquo;in the code&rdquo;), red (&ldquo;not in the code&rdquo;), grey (&ldquo;probably not&rdquo;), or yellow (default / unknown). Tags are visual reminders only &mdash; they never change the game logic.</p>
@@ -144,13 +145,13 @@
   <section>
     <h2>Online play &amp; chat</h2>
     <div class="card">
-      <p>Online Duel uses Apple <strong>Game Center</strong> for matchmaking, real-time data, and the global oz leaderboard. To play online you need:</p>
-      <ul>
-        <li>An Apple ID with Game Center enabled (free, comes with every Apple ID).</li>
-        <li>A chosen display name in VAULT. <strong>You can change your name only once</strong> &mdash; choose carefully.</li>
-        <li>To be at least 13 years old (chat involves communication with strangers).</li>
-      </ul>
-      <p>An optional text chat appears during each duel. Messages are sent device-to-device over Game Center&rsquo;s data channel &mdash; <strong>they are not stored on any server</strong>. To leave a duel at any time, tap <em>Forfeit</em> (you&rsquo;ll lose 2 oz). To block an abusive player, use <em>iOS Settings &rarr; Game Center &rarr; Restrict Multiplayer / Friends</em>.</p>
+      <p>Online play is optional on both platforms and requires you to be at least <strong>13 years old</strong> (it involves communication with strangers). An optional text chat appears during each duel; to leave a duel at any time, tap <em>Forfeit</em> (you&rsquo;ll lose 2 oz).</p>
+
+      <h3>On iPhone</h3>
+      <p>Online play uses Apple <strong>Game Center</strong> for matchmaking, real-time data, and the global oz leaderboard. You need an Apple ID with Game Center enabled (free, comes with every Apple ID) &mdash; nothing else to set up. VAULT shows your <strong>Game Center nickname</strong> to other players, so there&rsquo;s no separate name to choose in the app. Chat messages travel device-to-device over Game Center&rsquo;s data channel &mdash; <strong>they are not stored on any server</strong>. To block an abusive player, use <em>iOS Settings &rarr; Game Center &rarr; Restrict Multiplayer / Friends</em>.</p>
+
+      <h3>On Android</h3>
+      <p>Online play uses <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore) for sign-in, matchmaking, real-time data, and the global oz leaderboard. Tap <em>Sign in with Google</em> when you open an online mode (Online Duel, Group Heist) or the Ranking screen; while signed out the game stays fully single-player and offline-duel only, and no account data leaves your device. Other players see the <strong>name on your Google account</strong>. Chat messages are relayed through Cloud Firestore for the duration of the match. If another player is abusive, forfeit the duel and email us their display name and the approximate time &mdash; we can suspend their online access. You can permanently delete your online data (leaderboard entry and sign-in account) at any time from <em>About &rarr; Delete my online data</em>.</p>
     </div>
   </section>
 
@@ -164,7 +165,7 @@
       <span class="badge">DEVELOPER</span>
       <span>T-Innovations</span>
     </div>
-    <p style="margin-top:14px;font-size:13px;">We typically respond within <strong>5 business days</strong>. When reporting a bug, please include your iOS version, iPhone model, the level or duel mode you were on, and a screenshot if possible.</p>
+    <p style="margin-top:14px;font-size:13px;">We typically respond within <strong>5 business days</strong>. When reporting a bug, please include your iOS or Android version, phone model, the level or duel mode you were on, and a screenshot if possible.</p>
   </section>
 
   <section>
@@ -177,27 +178,32 @@
 
     <details>
       <summary>I lost my progress after deleting the app. Can you restore it?</summary>
-      <div class="body">Single-player progress (oz balance, unlocked levels) is stored locally on your device. Deleting the app removes it, and we have no backup. Your Game Center leaderboard score is preserved by Apple, however.</div>
+      <div class="body">Single-player progress (oz balance, unlocked levels) is stored locally on your device. Deleting the app removes it, and we have no backup. Your leaderboard entry survives, however: on iPhone it is kept by Apple (Game Center); on Android it is kept in our Firebase leaderboard under the Google account you signed in with.</div>
     </details>
 
     <details>
-      <summary>Can I change my display name?</summary>
-      <div class="body">Yes, but only once. After your single allowed rename the name is locked permanently on that install. This rule exists to discourage impersonation and harassment between matches. Reinstalling the app does not reset the rename count.</div>
+      <summary>What name do other players see?</summary>
+      <div class="body">On iPhone: your Apple <strong>Game Center nickname</strong> — to change it, update your nickname in iOS Settings &rarr; Game Center. On Android: the <strong>name on the Google account</strong> you signed in with — change it in your Google account settings, or sign in with a different account. VAULT has no separate name field of its own.</div>
     </details>
 
     <details>
       <summary>I keep getting matched against bots / no one shows up.</summary>
-      <div class="body">VAULT uses Apple Game Center matchmaking. If no real opponent is available in your region within ~30 seconds, the match attempt may time out. Try again at a different time of day, or check that you&rsquo;re signed into Game Center in iOS Settings.</div>
+      <div class="body">Matchmaking pairs you with whoever is waiting at that moment (via Game Center on iPhone, via Firebase on Android). If no real opponent is available within ~30 seconds, the match attempt may time out. Try again at a different time of day, and check that you&rsquo;re online and signed in — Game Center in iOS Settings on iPhone, or <em>Sign in with Google</em> on the Online Duel screen on Android.</div>
     </details>
 
     <details>
       <summary>Someone was abusive in chat. What can I do?</summary>
-      <div class="body">Tap <em>Forfeit</em> to leave the duel immediately. To block the offending player, go to <em>iOS Settings &rarr; Game Center</em> on your iPhone and report them through Apple&rsquo;s tools. You can also email us at the address above with the offender&rsquo;s Game Center alias and approximate date/time &mdash; we will pass severe reports to Apple.</div>
+      <div class="body">Tap <em>Forfeit</em> to leave the duel immediately. On iPhone, block the offending player in <em>iOS Settings &rarr; Game Center</em> and report them through Apple&rsquo;s tools; you can also email us their Game Center alias and the approximate date/time and we will pass severe reports to Apple. On Android, email us the player&rsquo;s display name and the approximate date/time &mdash; we can suspend their access to online play.</div>
     </details>
 
     <details>
-      <summary>Why does the Ranking screen show &ldquo;Leaderboard not configured yet&rdquo;?</summary>
-      <div class="body">This message appears when the Game Center leaderboard tied to VAULT hasn&rsquo;t been provisioned or hasn&rsquo;t received its first scores yet. It will populate automatically once players start logging wins.</div>
+      <summary>Why is the Ranking screen empty?</summary>
+      <div class="body">The global Top 10 leaderboard fills in as players log wins. If it&rsquo;s empty, make sure you&rsquo;re signed in — to Game Center (iOS Settings &rarr; Game Center) on iPhone, or with your Google account on Android. While signed out you won&rsquo;t appear and the Ranking screen stays empty. Newly earned scores can take a short while to show.</div>
+    </details>
+
+    <details>
+      <summary>How do I delete my online data? (Android)</summary>
+      <div class="body">Open VAULT &rarr; tap the &ldquo;<strong>&#9432;</strong>&rdquo; info icon &rarr; <em>Delete my online data</em>. This removes your leaderboard entry and deletes your sign-in account from our Firebase project. Single-player progress on the device is not affected. On iPhone there is nothing to delete on our side &mdash; Apple holds your Game Center data under your Apple ID.</div>
     </details>
 
     <details>
@@ -209,7 +215,9 @@
   <section>
     <h2>Legal</h2>
     <div class="card-recessed">
-      <p>The full <strong>Privacy Policy</strong> and <strong>Terms of Use</strong> are included inside the app: open VAULT &rarr; tap the &ldquo;<strong>&#9432;</strong>&rdquo; info icon in the top-right corner of the home screen.</p>
+      <p><strong>iPhone:</strong> <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Use</a><br>
+      <strong>Android:</strong> <a href="./privacy-android.html">Privacy Policy</a> &middot; <a href="./terms-android.html">Terms of Use</a></p>
+      <p>The same documents are included inside the app: open VAULT &rarr; tap the &ldquo;<strong>&#9432;</strong>&rdquo; info icon in the top-right corner of the home screen.</p>
       <p>For inquiries about either policy: <a href="mailto:t-innovations@outlook.com">t-innovations@outlook.com</a>.</p>
     </div>
   </section>
